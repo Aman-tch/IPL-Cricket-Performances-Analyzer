@@ -7,8 +7,8 @@ import matplotlib.pyplot as plt
 st.title("🏏 Cricket Player Performance Analyzer")
 
 # Load Data
-deliveries = pd.read_csv("C:/Users/Aman Singh/OneDrive/Desktop/Cricket performance/Data/deliveries.csv")
-matches = pd.read_csv("C:/Users/Aman Singh/OneDrive/Desktop/Cricket performance/Data/matches.csv")
+deliveries = pd.read_csv("Data/deliveries.csv")
+matches = pd.read_csv("Data/matches.csv")
 # Team names standardize 
 
 matches["winner"] = matches["winner"].replace({
