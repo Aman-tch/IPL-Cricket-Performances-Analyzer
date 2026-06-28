@@ -184,6 +184,14 @@ Interested in:
 - Machine Learning
 - Artificial Intelligence
 - Python Development
+- 
 
 ---
+## 📸 Dashboard Preview
+
+![Dashboard](dashboard.png)
+
+## 🚀 Live Demo
+
+👉 https://ipl-cricket-performances-analyzer-rfwwpyxhwjxcqbqlbg4hif.streamlit.app/
 
